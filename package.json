@@ -17,7 +17,7 @@
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
     "tailwindcss": "^3.4.16",
-    "vite": "^6.0.3"
+    "vite": "^7.2.6"
   },
   "dependencies": {
     "cssnano": "^7.0.6"
